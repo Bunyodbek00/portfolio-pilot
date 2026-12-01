@@ -27,8 +27,6 @@ A single index.html file using plain HTML, CSS and JavaScript, with no build ste
 
 To run it locally, open index.html in a browser.
 
-Coursework
-
 Created for the Business Fundamentals (UDE4051CM) module portfolio, Task 2: Create a website.
 
 AI use: The website was developed with the help of Claude (Anthropic), as permitted by the assignment brief for the website task.
