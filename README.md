@@ -1,7 +1,7 @@
 # portfolio-pilot
 Website for PortfolioPilot, a startup helping students and junior developers get internship-ready (CV, GitHub, portfolio site). Built for the Business Fundamentals (UDE4051CM) coursework.
 
-Live site: [https://YOUR_USERNAME.github.io/portfoliopilot/](https://bunyodbek00.github.io/portfolio-pilot/)
+Live site: (https://bunyodbek00.github.io/portfolio-pilot/)
 
 About the business
 Mission: To help students and junior developers turn their skills into a professional presentation, so they can win internships and first jobs.
